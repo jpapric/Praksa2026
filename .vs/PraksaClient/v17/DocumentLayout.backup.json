@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|c:\\users\\acer\\desktop\\praksa2026\\praksaclient\\praksaclient\\viewmodels\\xmastreeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|solutionrelative:praksaclient\\viewmodels\\xmastreeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|c:\\users\\acer\\desktop\\praksa2026\\praksaclient\\praksaclient\\views\\xmastreeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|solutionrelative:praksaclient\\views\\xmastreeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|c:\\users\\acer\\desktop\\praksa2026\\praksaclient\\praksaclient\\helpers\\genericcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|solutionrelative:praksaclient\\helpers\\genericcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|c:\\users\\acer\\desktop\\praksa2026\\praksaclient\\praksaclient\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E345F18A-83E6-4067-BF29-3E49F473C893}|PraksaClient\\PraksaClient.csproj|solutionrelative:praksaclient\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\Helpers\\GenericCommand.cs",
+              "RelativeDocumentMoniker": "PraksaClient\\Helpers\\GenericCommand.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\Helpers\\GenericCommand.cs",
+              "RelativeToolTip": "PraksaClient\\Helpers\\GenericCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:31:55.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XMasTreeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\ViewModels\\XMasTreeViewModel.cs",
+              "RelativeDocumentMoniker": "PraksaClient\\ViewModels\\XMasTreeViewModel.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\ViewModels\\XMasTreeViewModel.cs",
+              "RelativeToolTip": "PraksaClient\\ViewModels\\XMasTreeViewModel.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwJkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:22:42.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PraksaClient\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\MainWindow.xaml",
+              "RelativeToolTip": "PraksaClient\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T08:19:27.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XmasTreeView.xaml",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\Views\\XmasTreeView.xaml",
+              "RelativeDocumentMoniker": "PraksaClient\\Views\\XmasTreeView.xaml",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\Praksa2026\\PraksaClient\\PraksaClient\\Views\\XmasTreeView.xaml",
+              "RelativeToolTip": "PraksaClient\\Views\\XmasTreeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T08:51:12.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
